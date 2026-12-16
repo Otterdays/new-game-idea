@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Bun
+node_modules/
+dist/
+build/
+.bun/
+
+# Rust
+target/
+**/*.rs.bk
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Blender backups
+*.blend1
+*.blend2
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
