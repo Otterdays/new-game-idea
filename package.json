@@ -1,0 +1,11 @@
+{
+  "name": "new-game-idea-root",
+  "private": true,
+  "scripts": {
+    "build:client": "bun build ./client/src/main.ts --outdir ./client/dist --target browser --sourcemap=external",
+    "dev:gateway": "bun --watch ./gateway/src/index.ts",
+    "start:gateway": "bun ./gateway/src/index.ts",
+    "start:server": "cargo run --manifest-path ./server/Cargo.toml",
+    "test:server": "cargo test --manifest-path ./server/Cargo.toml"
+  }
+}

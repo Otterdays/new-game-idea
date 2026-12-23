@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Game Idea — Starter Zone</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-panel">
+        <div class="hud-title">Starter Zone</div>
+        <div class="hud-row">
+          <span>Status</span>
+          <strong id="hud-status">Connecting…</strong>
+        </div>
+        <div class="hud-row">
+          <span>Backend</span>
+          <strong id="hud-backend">Init…</strong>
+        </div>
+        <div class="hud-row">
+          <span>Player ID</span>
+          <strong id="hud-player-id">—</strong>
+        </div>
+        <div class="hud-row">
+          <span>Players</span>
+          <strong id="hud-player-count">0</strong>
+        </div>
+        <div class="hud-row">
+          <span>Server Tick</span>
+          <strong id="hud-tick">0</strong>
+        </div>
+        <div class="hud-hint">Move: WASD / Arrows • Shift: Sprint</div>
+      </div>
+    </div>
+
+    <script type="module" src="/dist/main.js"></script>
+  </body>
+</html>

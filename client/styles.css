@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101622;
+  color: #e6eefb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  pointer-events: none;
+}
+
+.hud-panel {
+  min-width: 220px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(14, 20, 32, 0.72);
+  border: 1px solid rgba(148, 179, 224, 0.25);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hud-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8cc5ff;
+  margin-bottom: 8px;
+}
+
+.hud-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #b7c8e0;
+}
+
+.hud-row strong {
+  color: #f3f7ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-hint {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(148, 179, 224, 0.18);
+  font-size: 11px;
+  color: #8ea4c4;
+}
